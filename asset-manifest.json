@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/radio-atividade-frontend/static/css/main.9cf41ac5.css",
+    "main.js": "/radio-atividade-frontend/static/js/main.1f898fa6.js",
+    "index.html": "/radio-atividade-frontend/index.html",
+    "main.9cf41ac5.css.map": "/radio-atividade-frontend/static/css/main.9cf41ac5.css.map",
+    "main.1f898fa6.js.map": "/radio-atividade-frontend/static/js/main.1f898fa6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9cf41ac5.css",
+    "static/js/main.1f898fa6.js"
+  ]
+}
